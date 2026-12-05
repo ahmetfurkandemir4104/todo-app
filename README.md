@@ -2,7 +2,7 @@
 
 React ve Bootstrap 5 ile geliştirilmiş, görev ekleme, listeleme, güncelleme ve silme (CRUD) işlemlerini yapan bir görev takip uygulaması. Görevler tarayıcının LocalStorage'ında saklanır; sayfa yenilense de kaybolmaz.
 
-**Canlı demo:** _(Netlify linki buraya eklenecek)_
+**Canlı demo:** https://todo-app-e3st.netlify.app
 
 ![Uygulama ekran görüntüsü](screenshots/uygulama.png)
 
@@ -36,7 +36,7 @@ src/
 
 ## Kurulum ve Çalıştırma
 ```
-git clone <repo-linki>
+git clone https://github.com/ahmetfurkandemir4104/todo-app.git
 cd todo-app
 npm install
 npm run dev
